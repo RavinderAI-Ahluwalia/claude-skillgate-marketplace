@@ -1,0 +1,9 @@
+{
+  "strictKnownMarketplaces": [
+    { "source": "github", "repo": "anthropics/claude-plugins-official" },
+    { "source": "github", "repo": "your-org/claude-marketplace" },
+    { "source": "hostPattern", "hostPattern": "^claude\\.ai$" },
+    { "source": "skills-dir" }
+  ],
+  "disableSideloadFlags": true
+}
